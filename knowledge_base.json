@@ -1,0 +1,75 @@
+{
+  "symptoms": {
+    "1": "Fever",
+    "2": "Cough",
+    "3": "Headache",
+    "4": "Chest pain",
+    "5": "Sneezing",
+    "6": "Runny nose",
+    "7": "Fatigue",
+    "8": "Sore throat",
+    "9": "Shortness of breath",
+    "10": "Muscle aches",
+    "11": "Diarrhea",
+    "12": "Nausea",
+    "13": "Vomiting",
+    "14": "Loss of taste or smell",
+    "15": "Chills",
+    "16": "Sweating",
+    "17": "Abdominal pain",
+    "18": "Dizziness",
+    "19": "Rapid heartbeat",
+    "20": "Weight loss"
+  },
+
+  "rules": {
+    "1": {
+      "symptoms": [1, 2, 3, 10, 15],
+      "disease": "Flu"
+    },
+    "2": {
+      "symptoms": [2, 5, 6, 8],
+      "disease": "Common Cold"
+    },
+    "3": {
+      "symptoms": [1, 2, 9, 14, 7],
+      "disease": "COVID-19"
+    },
+    "4": {
+      "symptoms": [11, 12, 13, 17],
+      "disease": "Food Poisoning"
+    },
+    "5": {
+      "symptoms": [1, 2, 9, 4, 15],
+      "disease": "Pneumonia"
+    },
+    "6": {
+      "symptoms": [1, 15, 16, 7, 3],
+      "disease": "Malaria"
+    },
+    "7": {
+      "symptoms": [8, 5, 6],
+      "disease": "Allergic Rhinitis"
+    },
+    "8": {
+      "symptoms": [3, 18, 7],
+      "disease": "Migraine"
+    },
+    "9": {
+      "symptoms": [17, 11, 12],
+      "disease": "Gastroenteritis"
+    },
+    "10": {
+      "symptoms": [4, 9, 19],
+      "disease": "Heart Disease"
+    },
+    "11": {
+      "symptoms": [20, 7, 19],
+      "disease": "Hyperthyroidism"
+    },
+    "12": {
+      "symptoms": [1, 15, 7, 10],
+      "disease": "Typhoid"
+    }
+  }
+}
