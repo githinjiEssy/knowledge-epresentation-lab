@@ -7,7 +7,6 @@ The system uses **knowledge representation techniques** (facts and rules) to dia
 
 It demonstrates how artificial intelligence can simulate decision-making similar to a human expert using logical inference.
 
----
 
 ## 🎯 Objectives
 - Represent knowledge using **facts and rules**
@@ -15,8 +14,6 @@ It demonstrates how artificial intelligence can simulate decision-making similar
 - Apply **logical inference (IF–THEN rules)**
 - Build a functional diagnostic system
 - Organize and document a project using **GitHub**
-
----
 
 ## Symptoms Used
 The system uses the following symptoms:
@@ -42,8 +39,6 @@ The system uses the following symptoms:
 19. Rapid heartbeat  
 20. Weight loss  
 
----
-
 ## Diseases Detected
 The system can diagnose the following diseases:
 
@@ -60,8 +55,6 @@ The system can diagnose the following diseases:
 - Hyperthyroidism  
 - Typhoid  
 
----
-
 ## ⚙️ Rules Applied (IF–THEN)
 The system uses rule-based logic such as:
 
@@ -74,14 +67,10 @@ The system uses rule-based logic such as:
 
 The system checks whether selected symptoms match the rules and returns possible diagnoses.
 
----
-
 ## 🛠️ Technologies Used
 - Python 🐍  
 - JSON (for knowledge base)  
 - Git & GitHub  
-
----
 
 ## ▶️ How to Run the Program
 

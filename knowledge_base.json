@@ -24,7 +24,7 @@
 
   "rules": {
     "1": {
-      "symptoms": [1, 2, 3, 10, 15],
+      "symptoms": [1, 2, 3],
       "disease": "Flu"
     },
     "2": {
